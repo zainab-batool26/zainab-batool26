@@ -1,5 +1,5 @@
 # 💫 About Me:
-🚀 Full-Stack Developer | Backend Engineer | AI/ML Enthusiast<br>💻 BSCS | University of Lahore<br>🌱 Building scalable, production-ready applications<br>🔧 Skills: Python, JavaScript, React, Database Design, C++, REST APIs<br>🌐 Always learning, always shipping
+🚀 Full-Stack Developer | Backend Engineer | AI/ML Engineer
 
 
 ## 🌐 Socials:
